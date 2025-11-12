@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Modal with Video Background</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Momo+Trust+Display&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<style>
+    .log {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .logo {
+        width: 170px;
+        height: 130px;
+    }
+    
+    .cot {
+        background-color: #2a1e38c7;
+        width: 20% !important;
+        height: auto !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    label {
+        font-family: "Roboto", sans-serif;
+    }
+    
+    p {
+        color: white;
+        font-size: 30px;
+        font-family: "Amaranth", sans-serif;
+        font-weight: 700;
+    }
+    
+    button {
+        background-color: blueviolet !important;
+    }
+    
+    input {
+        background-color: transparent !important;
+        color: white !important;
+        border: 0px;
+    }
+    
+    @media (max-width: 640px) {
+        .cot {
+            width: 90% !important;
+        }
+    }
+</style>
+
+<body class="relative h-screen overflow-hidden">
+
+    <!-- Video Background -->
+    <video autoplay muted loop playsinline class="absolute w-full h-full object-cover">
+        <source src="5534694-hd_1280_720_24fps.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Black Overlay -->
+    <div class="absolute w-full h-full bg-black bg-opacity-20"></div>
+
+    <!-- Login Modal -->
+    <div class="log relative z-10 flex items-center justify-center h-screen log">
+        <div class=" cot  rounded-2xl shadow-2xl p-8 w-96 max-w-full">
+            <div class="w-full">
+                <div class="flex justify-center align-items-center">
+                    <img src="House Build Loader (2).gif" class="logo">
+                </div>
+                <form class="space-y-4">
+                    <!-- Email -->
+                    <div class="flex items-center gap-2 px-3 py-2 rounded-lg">
+                        <img src="id.png" alt="Email" class="w-8 h-8">
+                        <input autofocus type="email" placeholder="User Name" class="bg-transparent w-full focus:outline-none text-white placeholder-gray-300">
+                    </div>
+
+                    <!-- Password -->
+                    <div class="flex items-center gap-2  px-3 py-2 rounded-lg">
+                        <img src="padlock (1).png" alt="Password" class="w-8 h-8">
+                        <input type="password" placeholder="Password" class="bg-transparent w-full focus:outline-none text-white placeholder-gray-300">
+                    </div>
+                    <button type="submit" class="w-full text-white py-2 rounded-lg transition flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700">
+                        Login
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
